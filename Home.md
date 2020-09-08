@@ -1,4 +1,4 @@
-# c0mebackf0lders Documentation#
+# c0mebackf0lders Documentation
 
 > Prevents Folders from being removed from the Homescreen.
 > Delete a folder just by long pressing the folder you want to delete and boom the folder is deleted
